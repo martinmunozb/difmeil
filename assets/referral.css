@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f8fafd;
+  --surface: #ffffff;
+  --text: #1f1f1f;
+  --muted: #5f6368;
+  --border: #e8eaed;
+  --gold: #c6a15b;
+  --gold-soft: #f6efe1;
+  --on-gold: #1f1f1f;
+  --r-md: 16px;
+  --r-full: 999px;
+  --shadow: 0 1px 2px rgb(20 20 20 / 0.06), 0 8px 24px -8px rgb(20 20 20 / 0.16);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f0f0f;
+    --surface: #181818;
+    --text: #f1f1f1;
+    --muted: #aaaaaa;
+    --border: #2b2b2b;
+    --gold: #d6b46b;
+    --gold-soft: #2a2416;
+    --on-gold: #121212;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px -8px rgb(0 0 0 / 0.5);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+.card {
+  max-width: 480px;
+  padding: 40px 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+img { width: 56px; height: 56px; }
+h1 { margin: 16px 0 8px; font-size: 1.5rem; letter-spacing: -0.02em; }
+p { margin: 0 0 16px; color: var(--muted); }
+.code {
+  display: inline-block;
+  margin: 0;
+  padding: 12px 24px;
+  background: var(--gold-soft);
+  border: 1px dashed var(--gold);
+  border-radius: var(--r-full);
+  font: 600 1.25rem/1 ui-monospace, 'SF Mono', Menlo, monospace;
+  letter-spacing: 0.08em;
+  overflow-wrap: anywhere;
+  max-inline-size: 100%;
+  color: var(--text);
+}
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--gold);
+  color: var(--on-gold);
+  border-radius: var(--r-full);
+  font-weight: 600;
+  text-decoration: none;
+}
+ol { margin: 24px 0 0; padding-left: 20px; text-align: left; color: var(--muted); font-size: 0.9375rem; }
+li { margin-bottom: 8px; }
+.fine { margin-top: 24px; font-size: 0.8125rem; }
+a.plain { color: inherit; }
+
+.code-controls { margin: 8px 0 20px; }
+.code-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.copy-button {
+  min-height: 36px;
+  padding: 4px 12px;
+  border: 1px solid var(--gold);
+  border-radius: var(--r-full);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+.copy-button:hover { background: var(--gold-soft); }
+.copy-status { display: block; min-height: 1.4em; margin-top: 4px; color: var(--muted); font-size: 0.8125rem; }
