@@ -219,3 +219,22 @@ de Pages quedan pendientes de aprobación explícita del usuario.** Antes de
 publicar, comprobar que el remoto siga en la base revisada; si avanzó, revisar
 la nueva diferencia antes de integrar. No cambiar la configuración HTTPS ni
 otras funcionalidades como parte de esta publicación.
+
+## Revisión de captación orgánica del 29 de noviembre de 2026
+
+Se amplían las guías de notificaciones en español, inglés, francés, alemán y
+portugués con instrucciones por dispositivo para conservar o silenciar avisos
+por cuenta y diagnosticar duplicados. En móvil, la respuesta rápida aparece
+antes de la captura. Los saltos de sección funcionan con teclado y sin
+JavaScript.
+
+La portada inglesa describe la bandeja unificada de Difmeil para Chrome. Las
+guías de gestión inglesa y alemana explican las opciones de configuración y
+enlazan desde la rutina a las guías de notificaciones. Se conserva el inventario
+de 22 URLs y sus grupos canonical y hreflang. Los enlaces de instalación llevan
+a la ficha oficial de la extensión.
+
+La validación previa a la publicación incluye los dos generadores estáticos,
+117 pruebas de Node, Nu Validator en las 22 páginas y comprobaciones de
+navegación, teclado y diseño adaptable en Chromium. Para comprobar la versión
+publicada, consulta las instrucciones de [publicación en README.md](README.md#publicación).

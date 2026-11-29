@@ -86,3 +86,32 @@ for (const [lang, paths] of Object.entries(routes)) {
     });
   }
 }
+
+test('notification guides link directly to per-account setup and duplicate-alert troubleshooting', () => {
+  for (const [lang, paths] of Object.entries(routes)) {
+    const html = read(paths[1] + 'index.html');
+    assert.ok(html.indexOf('class="guide-answer"') < html.indexOf('class="guide-hero-image"'), lang);
+    assert.match(html, /class="guide-answer"[\s\S]*?href="#one-account"[\s\S]*?href="#duplicate-alerts"/, lang);
+    assert.match(html, /<section id="one-account"><h2>[\s\S]*?<li><strong>Android<\/strong>[\s\S]*?<\/ol><p>[^<]+<\/p><\/section>/, lang);
+    assert.match(html, /<h3 id="duplicate-alerts">/, lang);
+    assert.match(html, /<section id="setup">(?:(?!<\/section>)[\s\S])*?<p><a class="btn btn-primary" href="https:\/\/chromewebstore\.google\.com\//, lang);
+    const date = html.match(/"dateModified": "(\d{4}-\d\d-\d\d)"/)?.[1];
+    assert.equal(date, JSON.parse(read(`scripts/guides/${lang}.json`)).guides[1].dateModified, lang);
+    assert.ok(html.includes(`<time datetime="${date}">`), lang);
+  }
+});
+
+test('the English notification guide answers the main search intents in visible HTML', () => {
+  const html = read(routes.en[1] + 'index.html');
+  assert.match(html, /<section id="one-account"><h2>How to turn off notifications for one Gmail account<\/h2>/);
+  assert.match(html, /<h3 id="duplicate-alerts">How to stop duplicate Gmail notifications<\/h3>/);
+  assert.match(html, /<title>Gmail Notifications for Multiple Accounts: Setup &amp; Mute<\/title>/);
+});
+
+test('the English homepage and the account guide serve distinct install and setup intents', () => {
+  const home = read('en/index.html');
+  const inbox = read(routes.en[0] + 'index.html');
+  assert.match(home, /<title>Gmail Unified Inbox for Chrome \| Difmeil<\/title>/);
+  assert.match(inbox, /<a href="https:\/\/jasonsavard\.com\/wiki\/Checker_Plus_for_Gmail/);
+  assert.ok(inbox.includes(`href="${routes.en[1]}#duplicate-alerts"`));
+});

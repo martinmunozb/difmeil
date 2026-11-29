@@ -92,8 +92,8 @@ const shared = {
   },
   en: {
     file: 'en/index.html', lang: 'en', locale: 'en_US', canonical: 'https://difmeil.com/en/', privacyUrl: '/en/privacy/',
-    title: 'Difmeil — all your Gmail accounts in one inbox',
-    description: 'Read, search, reply and get notifications from all your Gmail accounts in one inbox. Free Chrome extension for up to 3 accounts.',
+    title: 'Gmail Unified Inbox for Chrome | Difmeil',
+    description: 'Read, search and reply across multiple Gmail accounts in one inbox. Add Difmeil to Chrome and connect up to 3 accounts free.',
     skip: 'Skip to content', menu: 'Open menu', language: 'Language', install: 'Add to Chrome',
     nav: ['Product', 'Features', 'Privacy', 'Pricing', 'FAQ'],
     hero: {
@@ -103,8 +103,8 @@ const shared = {
     },
     trust: ['A genuinely unified inbox', 'Mail goes directly between your browser and Google', 'Español, English, Français, Deutsch and Português'],
     product: {
-      eyebrow: 'See Difmeil in action', title: 'Fewer jumps. More control over your email.',
-      lead: 'For people managing several Gmail accounts who want to read, search and reply from one inbox without switching profiles.',
+      eyebrow: 'See Difmeil in action', title: 'A unified Gmail inbox for your work and personal accounts',
+      lead: 'Manage personal, work and client Gmail from the same inbox. Search across connected accounts and choose the right address when you reply.',
       mainTitle: 'Every message, ordered by date', mainText: 'The unified inbox combines messages from all your accounts and keeps each account color visible, so you always know where you are.',
       bullets: ['Search every account at once', 'Read, reply, forward, archive or delete', 'Switch to a single-account view whenever you need it'],
       alts: ['Difmeil unified inbox with messages from several Gmail accounts', 'Difmeil quick window showing several connected accounts', 'Difmeil appearance settings with language, theme and density controls'],
@@ -151,7 +151,7 @@ const shared = {
         ['How many accounts can I connect for free?', 'Up to 3. You can use the unified inbox, read, search, reply and organize without paying.'],
         ['What happens if I stop paying for Pro?', 'You return to the Free plan. Accounts that were already connected remain accessible, but you cannot add another while you have 3 or more. We never block your email because you stopped paying.'],
         ['How do I install Difmeil?', 'Select Add to Chrome to open the official Chrome Web Store listing. Install the extension, open it from your browser toolbar and connect your accounts through Google authorization.'],
-        ['Who is Difmeil for?', 'People managing several Gmail accounts, such as personal and work accounts, who need to check and organize their email from one inbox.'],
+        ['Who is Difmeil for?', 'Anyone who checks several Gmail accounts, including freelancers and virtual assistants handling client mail. You can scan all accounts together and open one account when you need to focus on it.'],
       ],
     },
     closing: { title: 'Your email is already scattered. Your attention does not have to be.', text: 'Bring your Gmail accounts together and know what arrived, where and when.', cta: 'Add to Chrome — free' },

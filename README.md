@@ -112,8 +112,8 @@ Las capturas actuales reutilizan únicamente la imagen segura de Ajustes,
 identificada como interfaz en español en cada idioma. No inventar capturas ni
 utilizar mensajes o datos personales. El servidor de vista previa no publica.
 
-La auditoría deja pendientes la redirección HTTP a HTTPS en GitHub Pages y la
-revisión del contraste de un enlace en las políticas; ver detalle en el informe.
+La revisión de captación, las intenciones por URL y el plan de medición están en
+[SEO_AUDIT.md](SEO_AUDIT.md#revisión-de-captación-orgánica-del-29-de-noviembre-de-2026).
 
 ## Instalación desde OpenAI Ads (preparada, sin publicar)
 
