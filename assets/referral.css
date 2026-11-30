@@ -75,6 +75,19 @@ li { margin-bottom: 8px; }
 .fine { margin-top: 24px; font-size: 0.8125rem; }
 a.plain { color: inherit; }
 
+.offer {
+  display: grid;
+  gap: 4px;
+  margin: 8px 0 20px;
+  padding: 18px 20px;
+  background: var(--gold);
+  color: var(--on-gold);
+  border-radius: var(--r-md);
+}
+.offer[hidden] { display: none; }
+.offer strong { font-size: 1.375rem; line-height: 1.25; letter-spacing: -0.02em; }
+.offer span { font-size: 0.875rem; }
+
 .code-controls { margin: 8px 0 20px; }
 .code-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
 .copy-button {
