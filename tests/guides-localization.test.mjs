@@ -4,6 +4,7 @@ import test from 'node:test';
 const root = new URL('../', import.meta.url);
 const origin = 'https://difmeil.com';
 const store = 'https://chromewebstore.google.com/detail/difmeil/eojoffejiddgjbjgkkgkfhccgofjejad';
+const notificationCampaign = '?utm_source=difmeil.com&utm_medium=referral&utm_campaign=gmail_notifications_guide_en';
 const routes = {
   es: ['/guias/gestionar-varias-cuentas-gmail/', '/guias/notificaciones-varias-cuentas-gmail/'],
   en: ['/en/guides/manage-multiple-gmail-accounts/', '/en/guides/notifications-multiple-gmail-accounts/'],
@@ -57,7 +58,8 @@ for (const [lang, paths] of Object.entries(routes)) {
       assert.match(html, /class="guide-hero-cta"/);
       assert.match(html, /src="\/assets\/product\/appearance.png" width="1280" height="800"/);
       assert.ok((html.match(/<details>/g) ?? []).length >= 5);
-      assert.doesNotMatch(html, /\{\{|undefined|noindex|gtag\(|oppref|utm_|aggregateRating|FAQPage/);
+      assert.doesNotMatch(html, /\{\{|undefined|noindex|gtag\(|oppref|aggregateRating|FAQPage/);
+      if (path !== routes.en[1]) assert.doesNotMatch(html, /utm_/);
     });
     test(`${lang} guide ${index + 1}: links, article and breadcrumb structured data`, () => {
       assert.ok(existsSync(new URL(path.slice(1) + 'index.html', root)), `missing ${path}`);
@@ -66,7 +68,9 @@ for (const [lang, paths] of Object.entries(routes)) {
       assert.equal(ids.length, new Set(ids).size);
       for (const [, ref] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
         const u = new URL(ref.replaceAll('&amp;', '&'), origin + path);
-        if (u.hostname === 'chromewebstore.google.com') assert.equal(u.href, store);
+        if (u.hostname === 'chromewebstore.google.com') {
+          assert.equal(u.href, store + (path === routes.en[1] ? notificationCampaign : ''));
+        }
         if (u.origin !== origin) continue;
         const file = u.pathname.endsWith('/') ? u.pathname + 'index.html' : u.pathname;
         assert.ok(existsSync(new URL(file.slice(1), root)), `missing ${ref}`);
@@ -105,7 +109,12 @@ test('the English notification guide answers the main search intents in visible 
   const html = read(routes.en[1] + 'index.html');
   assert.match(html, /<section id="one-account"><h2>How to turn off notifications for one Gmail account<\/h2>/);
   assert.match(html, /<h3 id="duplicate-alerts">How to stop duplicate Gmail notifications<\/h3>/);
-  assert.match(html, /<title>Gmail Notifications for Multiple Accounts: Setup &amp; Mute<\/title>/);
+  const title = 'How to Get Gmail Notifications from Multiple Accounts';
+  assert.ok(html.includes(`<title>${title}</title>`));
+  assert.ok(html.includes(`<h1>${title}</h1>`));
+  assert.match(html, /class="guide-answer">(?:(?!<\/div>)[\s\S])*?href="#setup"/);
+  assert.match(html, /class="guide-hero-cta"><a[^>]+>Install Difmeil for Free<\/a>/);
+  assert.match(html, /<p class="guide-lead">[^<]*up to three Gmail accounts/);
 });
 
 test('the English homepage and the account guide serve distinct install and setup intents', () => {

@@ -93,12 +93,12 @@
     },
     {
       "key": "notifications",
-      "seoTitle": "Gmail Notifications for Multiple Accounts: Setup & Mute",
-      "title": "How to Get Gmail Notifications for Multiple Accounts",
-      "description": "Turn Gmail alerts on for one or more accounts, mute a single account on Android, iPhone or desktop, and find what is sending duplicate notifications.",
+      "seoTitle": "How to Get Gmail Notifications from Multiple Accounts",
+      "title": "How to Get Gmail Notifications from Multiple Accounts",
+      "description": "Set up alerts for multiple Gmail accounts on desktop, Android or iPhone, mute one account, or use Difmeil for Chrome alerts without open Gmail tabs.",
       "eyebrow": "Gmail notifications · A practical guide",
-      "lead": "You can get Gmail notifications for several accounts or keep alerts on for just one. Change the setting in each account and check which apps are sending alerts if you see duplicates.",
-      "quick": "On <a href=\"#desktop\">desktop</a>, open each Gmail mailbox and enable desktop alerts for the accounts you want. On <a href=\"#mobile\">Android or iPhone</a>, choose a notification level for each account in the Gmail app. You can <a href=\"#one-account\">mute one account</a> while keeping the others active, or <a href=\"#duplicate-alerts\">check what is sending duplicate alerts</a>.",
+      "lead": "Set up Gmail’s own alerts account by account. If you work in Chrome on a computer and want alerts without keeping Gmail tabs open, Difmeil’s free plan covers up to three Gmail accounts.",
+      "quick": "On <a href=\"#desktop\">desktop</a>, open each Gmail mailbox and enable desktop alerts for the accounts you want. To get alerts without keeping those tabs open, <a href=\"#setup\">set up Difmeil in Chrome</a>. On <a href=\"#mobile\">Android or iPhone</a>, choose a notification level for each account in the Gmail app. You can <a href=\"#one-account\">mute one account</a> or <a href=\"#duplicate-alerts\">check what is sending duplicate alerts</a>.",
       "sections": [
         {
           "id": "one-account",
@@ -146,9 +146,10 @@
           "html": "<h2>Frequently asked questions</h2><div class=\"faq-list\"><details><summary>Can Gmail notify me about two accounts at the same time?</summary><p>Yes. Configure each account’s notification preferences. On mobile, review each added account in Gmail and allow app notifications. On desktop, check Gmail’s mailbox settings, browser permission and device settings.</p></details><details><summary>Do I have to switch to an account to get its notifications?</summary><p>No. Switching the mailbox you are viewing is different from configuring its alerts. Keep the relevant accounts signed in or connected, and check the conditions of the app you use.</p></details><details><summary>Does Difmeil need Gmail tabs open?</summary><p>No. Its background checks do not require an open Gmail tab. Chrome must be running, Difmeil enabled and the account connected. Alerts depend on periodic checks and device notification settings.</p></details><details><summary>Will Difmeil notify me if Chrome is completely closed?</summary><p>Do not expect that. Difmeil runs as a Chrome extension, not as a separate desktop notification service. Keep Chrome running when you want it to check your mail.</p></details><details><summary>Can I mute just one Gmail account?</summary><p>Yes. Difmeil’s basic per-account notification switch is available on the free plan. Advanced per-account overrides and notification schedules require Pro. Gmail mobile also has account-specific notification preferences.</p></details><details><summary>Why do I see unread messages but receive no alert?</summary><p>An unread count is not a promise of a new notification. A message may already have been notified, read before a check or excluded by settings. Use a fresh message to test the setup.</p></details><details><summary>Does All inboxes turn on notifications for every mobile account?</summary><p>No. It combines the reading view. Check notification settings for every account and the Gmail app’s device permission separately.</p></details></div>"
         }
       ],
-      "dateModified": "2026-11-29",
-      "heroCta": "Add Difmeil to Chrome",
-      "imageAlt": "Difmeil settings in Spanish with the Appearance panel open and Notifications in the sidebar"
+      "dateModified": "2026-12-01",
+      "heroCta": "Install Difmeil for Free",
+      "imageAlt": "Difmeil settings in Spanish with the Appearance panel open and Notifications in the sidebar",
+      "storeCampaign": "gmail_notifications_guide_en"
     }
   ]
 }

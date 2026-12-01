@@ -238,3 +238,99 @@ La validación previa a la publicación incluye los dos generadores estáticos,
 117 pruebas de Node, Nu Validator en las 22 páginas y comprobaciones de
 navegación, teclado y diseño adaptable en Chromium. Para comprobar la versión
 publicada, consulta las instrucciones de [publicación en README.md](README.md#publicación).
+
+## Guía inglesa de notificaciones y medición de instalaciones — 1 de diciembre de 2026
+
+Cambios implementados localmente el 1 de diciembre de 2026. La fecha de
+despliegue y la del primer rastreo posterior se registrarán cuando se publiquen.
+
+### Línea base de Google Search Console
+
+Datos facilitados para el periodo del 1 al 28 de noviembre de 2026.
+
+| Alcance | Impresiones | Clics | CTR | Posición media |
+| --- | ---: | ---: | ---: | ---: |
+| Difmeil | 789 | 1 | 0,13 % | 7,38 |
+| `/en/guides/notifications-multiple-gmail-accounts/` | 602 | 0 | 0,00 % | 6,92 |
+
+La guía concentró el 76,3 % de las impresiones. El corte incluye el cambio de
+metadatos del 27 de noviembre (`b929458`) por fecha de commit, con fecha de
+recrawl desconocida. La revisión de contenido del 29 (`5747c51`) queda fuera del
+periodo. El agregado no permite atribuir el CTR a un título concreto. Faltan
+consultas, dispositivos, países y el aspecto del resultado que vio cada usuario.
+Las visitas a la ficha y las instalaciones atribuibles a la guía en el periodo
+base son desconocidas.
+
+### Intención y cambios
+
+El título publicado «Gmail Notifications for Multiple Accounts: Setup & Mute»
+cubre configuración y silenciamiento. El H1 ya encabeza la guía como tutorial
+(«How to Get Gmail Notifications for Multiple Accounts»). La descripción
+publicada cubre dispositivos, silenciamiento y duplicados. El contenido ya
+resuelve habilitar avisos por cuenta, conservar solo una, evitar alertas
+duplicadas y configurar Difmeil. Se preservan las instrucciones y sus anclas.
+
+Se adopta «How to Get Gmail Notifications from Multiple Accounts» como título
+y H1 ingleses. La formulación expresa la tarea principal y «from» identifica
+las cuentas como origen de los avisos. La nueva descripción conserva el
+alcance por dispositivo y el silenciamiento, y anticipa el caso en que Difmeil
+aporta valor en Chrome. Es una hipótesis editorial, sin evidencia de superioridad
+del CTR. Google puede generar títulos y resúmenes distintos según la búsqueda.
+[Títulos](https://developers.google.com/search/docs/appearance/title-link) y
+[resúmenes](https://developers.google.com/search/docs/appearance/snippet).
+
+La respuesta rápida inglesa mantiene la configuración nativa de Gmail y añade
+un salto directo a la instalación y configuración de Difmeil. En las cinco
+versiones, el CTA principal menciona la instalación gratuita y la introducción
+explica el beneficio de recibir avisos con las pestañas de Gmail cerradas y el
+límite de tres cuentas gratis. Los pasos existentes indican que Chrome debe
+seguir en ejecución. En español, francés, alemán y portugués se conservan
+título, H1 y descripción. La tarjeta inglesa de portada y los enlaces
+editoriales regenerados reflejan el nuevo título donde corresponde.
+[Notificaciones de Gmail en ordenador](https://support.google.com/mail/answer/1075549?hl=en&co=GENIE.Platform%3DDesktop).
+
+### SEO técnico y verificación
+
+En producción, las diez guías respondieron 200 con canonical propia, un H1,
+metadescripción, alternates recíprocos en cinco idiomas más `x-default` inglés y
+JSON-LD `Article` y `BreadcrumbList` asociado a la URL e idioma correctos.
+`robots.txt` anuncia el sitemap, que contiene las mismas 22 URLs que el
+repositorio. El HTTP de la portada devuelve 301 a HTTPS, resolviendo la
+observación histórica de esta auditoría. En local se mantienen las rutas,
+fragmentos, canonical, hreflang, robots y sitemap. El generador sincroniza
+Open Graph, Twitter, Article y breadcrumbs con los textos y la fecha revisados.
+Las guías de gestión y notificaciones conservan propósitos distintos y sus
+propias URLs. Se comprobó el HTML servido, no la canonical seleccionada por
+Google ni la elegibilidad de resultados enriquecidos en su herramienta.
+
+Se ejecutaron los dos generadores estáticos, 127 pruebas de Node, lectura XML
+del sitemap, Nu HTML Validator sin errores en los siete HTML modificados y
+`git diff --check`. Chromium validó las cinco guías de notificaciones a 320,
+390 y 1440 px, con y sin JavaScript, con CTA visible y sin desbordamiento
+horizontal. El salto inglés al apartado de configuración funciona con teclado.
+
+### Evaluación después de publicar
+
+1. Registrar el despliegue. En Inspección de URLs revisar la canonical elegida y
+   la fecha de rastreo. En Search Console filtrar la URL inglesa exacta y guardar
+   impresiones, clics, CTR y posición por consulta, dispositivo y país. Comparar
+   28 días completos tras el primer rastreo con el periodo base y anotar cambios
+   de posición o de mezcla de consultas.
+2. Los enlaces a Chrome Web Store en la guía inglesa llevan
+   `utm_source=difmeil.com`, `utm_medium=referral` y
+   `utm_campaign=gmail_notifications_guide_en`. La tienda respondió 200 y retuvo
+   los parámetros tras redirigir a su URL actual. El medio identifica el paso
+   de la guía a la tienda y abarca las visitas a la guía desde cualquier canal.
+3. En Analytics de la ficha, comprobar que la integración GA4 esté activa y
+   evaluar como KPI principal el evento `install` para esa campaña. Usar
+   `page_view` de la ficha como paso intermedio y calcular instalaciones por
+   visita a ficha para la misma campaña y ventana. Anotar los umbrales de
+   privacidad y esperar 24–48 horas para datos definitivos. El panel privado
+   no se ha consultado y todavía no se ha verificado la llegada de eventos.
+   Las métricas de conexión de Gmail quedan como señal global de activación
+   sin atribución a esta campaña.
+   [Atribución en Analytics de Chrome Web Store](https://developer.chrome.com/docs/webstore/google-analytics).
+4. Evaluar primero las instalaciones atribuidas y usar los clics y visitas a
+   ficha para localizar la fricción. Si el volumen sigue bajo, ampliar la
+   ventana antes de concluir. Los resultados corresponden al conjunto de
+   cambios y no aíslan el efecto del título.

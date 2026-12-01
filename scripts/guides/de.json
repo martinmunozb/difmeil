@@ -96,7 +96,7 @@
       "title": "Benachrichtigungen von mehreren Gmail-Konten erhalten",
       "description": "Aktiviere Gmail-Benachrichtigungen für mehrere Konten, schalte einzelne Konten auf Android, iPhone oder am PC stumm und vermeide doppelte Hinweise.",
       "eyebrow": "Gmail-Benachrichtigungen · Ein praktischer Ratgeber",
-      "lead": "Du kannst Gmail-Hinweise für mehrere Konten oder nur für eines erhalten. Stelle sie pro Konto ein und prüfe bei doppelten Hinweisen, welche App sie sendet.",
+      "lead": "Du kannst Gmail-Benachrichtigungen für jedes Konto einzeln ein- oder ausschalten. Mit Difmeil erhältst du in Chrome am Computer Benachrichtigungen für bis zu drei Gmail-Konten kostenlos, auch wenn die Gmail-Tabs geschlossen sind.",
       "quick": "Öffne am <a href=\"#desktop\">Computer</a> die einzelnen Postfächer und aktiviere die gewünschten Desktop-Benachrichtigungen. Wähle auf <a href=\"#mobile\">Android oder iPhone</a> eine Einstellung pro Konto in der Gmail-App. Du kannst <a href=\"#one-account\">ein einzelnes Konto stummschalten</a> oder <a href=\"#duplicate-alerts\">die Quelle doppelter Hinweise finden</a>.",
       "sections": [
         {
@@ -146,8 +146,8 @@
         }
       ],
       "seoTitle": "Gmail-Benachrichtigungen für mehrere Konten einstellen",
-      "dateModified": "2026-11-29",
-      "heroCta": "Difmeil zu Chrome hinzufügen",
+      "dateModified": "2026-12-01",
+      "heroCta": "Difmeil kostenlos installieren",
       "imageAlt": "Difmeil-Einstellungen auf Spanisch mit geöffnetem Bereich Darstellung und Benachrichtigungen in der Seitenleiste"
     }
   ]

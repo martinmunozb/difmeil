@@ -25,8 +25,14 @@ export function guideDocument(lang, guide) {
     : ui.date;
   const imageAlt = guide.imageAlt ?? ui.imageAlt;
   const other = guides.find(g => g.key !== guide.key);
-  const resolve = (html) => html.replace(/\{\{(home|privacy|store|inbox|notifications)\}\}/g, (_, key) => ({ home: config.home, privacy: config.privacy, store: storeUrl, ...config.routes })[key]);
-  const install = (label, cls = 'btn btn-primary') => `<a class="${cls}" href="${storeUrl}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+  const storeLink = guide.storeCampaign ? `${storeUrl}?${new URLSearchParams({
+    utm_source: new URL(origin).hostname,
+    utm_medium: 'referral',
+    utm_campaign: guide.storeCampaign,
+  })}` : storeUrl;
+  const storeHref = escape(storeLink);
+  const resolve = (html) => html.replace(/\{\{(home|privacy|store|inbox|notifications)\}\}/g, (_, key) => ({ home: config.home, privacy: config.privacy, store: storeHref, ...config.routes })[key]);
+  const install = (label, cls = 'btn btn-primary') => `<a class="${cls}" href="${storeHref}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
   const isNotifications = guide.key === 'notifications';
   const heroImage = `<figure class="guide-hero-image"><picture><source type="image/webp" srcset="/assets/product/appearance-640.webp 640w, /assets/product/appearance.webp 1280w" sizes="(max-width: 980px) calc(100vw - 40px), 44vw"><img src="/assets/product/appearance.png" width="1280" height="800" fetchpriority="high" decoding="async" alt="${escape(imageAlt)}"></picture><figcaption>${escape(ui.imageCaption)}</figcaption></figure>`;
   const quickAnswer = `<div class="guide-answer"><strong>${escape(ui.quick)}</strong><p>${resolve(guide.quick)}</p><a href="#comparison">${escape(ui.compare)}</a></div>`;

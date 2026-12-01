@@ -95,7 +95,7 @@
       "title": "Como receber notificações de várias contas do Gmail",
       "description": "Ative notificações de várias contas do Gmail, silencie só uma no Android, iPhone ou computador e descubra por que os avisos chegam em duplicidade.",
       "eyebrow": "Notificações do Gmail · Um guia prático",
-      "lead": "Você pode receber alertas de várias contas do Gmail ou manter os avisos de apenas uma. Ajuste cada conta e confira qual aplicativo está enviando notificações duplicadas.",
+      "lead": "Você pode ativar ou silenciar as notificações do Gmail em cada conta. No computador, o plano gratuito do Difmeil permite receber alertas de até três contas no Chrome, mesmo com as abas do Gmail fechadas.",
       "quick": "No <a href=\"#desktop\">computador</a>, abra cada caixa e ative os avisos desejados. No <a href=\"#mobile\">Android ou iPhone</a>, escolha o nível de notificações de cada conta no app do Gmail. Você pode <a href=\"#one-account\">silenciar só uma conta</a> ou <a href=\"#duplicate-alerts\">identificar a origem dos alertas duplicados</a>.",
       "sections": [
         {
@@ -145,8 +145,8 @@
         }
       ],
       "seoTitle": "Notificações do Gmail por conta: ativar ou silenciar",
-      "dateModified": "2026-11-29",
-      "heroCta": "Adicionar o Difmeil ao Chrome",
+      "dateModified": "2026-12-01",
+      "heroCta": "Instalar o Difmeil grátis",
       "imageAlt": "Configurações do Difmeil em espanhol com a tela de Aparência aberta e Notificações no menu lateral"
     }
   ]
