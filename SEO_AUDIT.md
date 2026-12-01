@@ -241,8 +241,8 @@ publicada, consulta las instrucciones de [publicación en README.md](README.md#p
 
 ## Guía inglesa de notificaciones y medición de instalaciones — 1 de diciembre de 2026
 
-Cambios implementados localmente el 1 de diciembre de 2026. La fecha de
-despliegue y la del primer rastreo posterior se registrarán cuando se publiquen.
+Cambios implementados el 1 de diciembre de 2026. El despliegue y el punto de
+partida de la medición se registran al final de esta sección.
 
 ### Línea base de Google Search Console
 
@@ -334,3 +334,46 @@ horizontal. El salto inglés al apartado de configuración funciona con teclado.
    ficha para localizar la fricción. Si el volumen sigue bajo, ampliar la
    ventana antes de concluir. Los resultados corresponden al conjunto de
    cambios y no aíslan el efecto del título.
+
+### Despliegue y revisión a 14 días
+
+- **Producción.** GitHub Pages registró el despliegue correcto de `e717445` el
+  **1 de diciembre de 2026 a las 17:31:04 CET (Europe/Madrid)**. Se verificó
+  que las 22 páginas del sitemap, `sitemap.xml`, `robots.txt` y `llms.txt`
+  devuelven 200 y coinciden con el contenido del commit. La guía inglesa
+  sirve el nuevo título y H1, el CTA de instalación y el salto a configuración.
+  [Ejecución de Pages](https://github.com/martinmunozb/difmeil/actions/runs/46691975472).
+- **Atribución.** Los seis enlaces a la tienda de la guía publicada llevan
+  `difmeil.com / referral / gmail_notifications_guide_en`. La ficha oficial
+  devuelve 200 y conserva los tres UTM tras la redirección. La verificación
+  del evento `install` queda pendiente: la conexión disponible de Analytics
+  no expone ninguna propiedad seleccionada y el navegador de esta sesión no
+  pudo abrir el panel privado. El valor inicial de instalaciones atribuibles
+  queda como **no disponible**. Las solicitudes a la ficha durante las pruebas
+  pueden aparecer como visitas de control.
+- **Search Console.** La inspección del 1 de diciembre muestra la guía enviada
+  e indexada, con la misma canonical declarada y elegida por Google. El último
+  rastreo registrado fue el 27 de noviembre a las 11:01 CET. Registrar el
+  primer rastreo posterior al despliegue cuando esté disponible.
+
+| Ventana y alcance | Impresiones | Clics | CTR | Posición media | Instalaciones atribuidas |
+| --- | ---: | ---: | ---: | ---: | --- |
+| 17–30 de noviembre, búsqueda web, URL inglesa exacta | 1.012 | 0 | 0,00 % | 6,97 | No disponible |
+| 2–15 de diciembre, mismos filtros | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+
+El corte previo de 14 días procede de Search Console y el 29 y 30 de noviembre
+eran provisionales al extraerlo. La línea base original del 1 al 28 de
+noviembre se conserva arriba. El **15 de diciembre** se cumplen los 14 días
+desde el despliegue. Hacer ese día la lectura preliminar y cerrar el corte
+el **18 de diciembre**, una vez consolidados los datos, con 14 días naturales
+completos del 2 al 15 de diciembre y refrescando el corte previo. Usar la misma
+URL y tipo de búsqueda y anotar qué días son posteriores al nuevo rastreo.
+
+Para el corte de tienda, consultar por campaña de sesión
+`gmail_notifications_guide_en`, fuente `difmeil.com` y medio `referral` en la
+propiedad GA4 de la extensión `eojoffejiddgjbjgkkgkfhccgofjejad`. Registrar
+`install`, `page_view`, instalaciones por visita si hay denominador y el estado
+de los umbrales de privacidad. El KPI cuenta instalaciones atribuidas al paso
+desde la guía a la tienda. La campaña incluye llegadas a la guía de cualquier
+canal. Registrar la zona horaria del informe para interpretar sus límites.
+[Atribución de instalaciones en Chrome Web Store](https://developer.chrome.com/docs/webstore/google-analytics).
