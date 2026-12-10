@@ -25,12 +25,7 @@ export function guideDocument(lang, guide) {
     : ui.date;
   const imageAlt = guide.imageAlt ?? ui.imageAlt;
   const other = guides.find(g => g.key !== guide.key);
-  const storeLink = guide.storeCampaign ? `${storeUrl}?${new URLSearchParams({
-    utm_source: new URL(origin).hostname,
-    utm_medium: 'referral',
-    utm_campaign: guide.storeCampaign,
-  })}` : storeUrl;
-  const storeHref = escape(storeLink);
+  const storeHref = escape(guide.storeUrl ?? storeUrl);
   const resolve = (html) => html.replace(/\{\{(home|privacy|store|inbox|notifications)\}\}/g, (_, key) => ({ home: config.home, privacy: config.privacy, store: storeHref, ...config.routes })[key]);
   const install = (label, cls = 'btn btn-primary') => `<a class="${cls}" href="${storeHref}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
   const isNotifications = guide.key === 'notifications';

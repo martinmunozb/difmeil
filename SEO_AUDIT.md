@@ -376,4 +376,26 @@ propiedad GA4 de la extensión `eojoffejiddgjbjgkkgkfhccgofjejad`. Registrar
 de los umbrales de privacidad. El KPI cuenta instalaciones atribuidas al paso
 desde la guía a la tienda. La campaña incluye llegadas a la guía de cualquier
 canal. Registrar la zona horaria del informe para interpretar sus límites.
+
+### Revisión de la guía inglesa del 10 de diciembre de 2026
+
+Línea base facilitada para los últimos 28 días de la URL inglesa: 2.476
+impresiones, 3 clics, 0,12 % de CTR y posición media 7,38. Las consultas
+compartidas se agrupan por tarea: activar avisos de varias cuentas, activar
+avisos de una cuenta específica o recibirlos solo de ella, y resolver duplicados.
+
+El título y el H1 ahora mencionan los avisos de una cuenta o de varias. La
+descripción anticipa los pasos por dispositivo y la solución de duplicados.
+La guía responde a esas tareas en el primer bloque y añade dos preguntas
+frecuentes. Conserva su URL, canonical, hreflang, anclas y estilos. El generador
+actualiza Open Graph, Twitter, Article y BreadcrumbList. Las preguntas usan
+HTML visible y desplegable. Google retiró el resultado enriquecido de FAQ.
+[Historial de Google Search Central](https://developers.google.com/search/updates).
+
+Los seis enlaces de instalación de esta guía pasan a la URL directa solicitada
+de Chrome Web Store, sin UTM. Desde el despliegue de esta revisión, los clics en
+esos enlaces dejan de atribuirse a la campaña `gmail_notifications_guide_en`.
+Al interpretar el corte anterior, registrar el cambio de URL de destino y la
+fecha de despliegue. Los datos de Search Console de la guía siguen siendo
+comparables con los mismos filtros y ventanas.
 [Atribución de instalaciones en Chrome Web Store](https://developer.chrome.com/docs/webstore/google-analytics).
